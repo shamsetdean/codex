@@ -5,7 +5,7 @@
 <p>
   <a href="https://shamsetdean.github.io/codex/"><img src="https://img.shields.io/badge/Lire-Codex-2c5cc5?style=flat-square" alt="Lire sur Codex" /></a>
   <img src="https://img.shields.io/badge/Auteurs-130%2B-0f1c2e?style=flat-square" alt="Plus de 130 auteurs" />
-  <img src="https://img.shields.io/badge/Domaine_public-France-0f1c2e?style=flat-square" alt="Domaine public" />
+  <img src="https://img.shields.io/badge/%C5%92uvres-du_domaine_public-0f1c2e?style=flat-square" alt="Œuvres du domaine public" />
   <img src="https://img.shields.io/badge/Traceur-aucun-b7791f?style=flat-square" alt="Aucun traceur" />
 </p>
 
